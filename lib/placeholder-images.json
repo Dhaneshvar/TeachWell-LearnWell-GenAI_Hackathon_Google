@@ -1,0 +1,28 @@
+{
+  "placeholderImages": [
+    {
+      "id": "story1_panel1",
+      "description": "A brave knight stood at the edge of a whispering forest, the path ahead shrouded in mist.",
+      "imageUrl": "https://picsum.photos/seed/knightforest/600/400",
+      "imageHint": "knight forest"
+    },
+    {
+      "id": "story1_panel2",
+      "description": "Deep inside, he discovered a glowing mushroom that lit up a hidden cave entrance.",
+      "imageUrl": "https://picsum.photos/seed/glowingmushroom/600/400",
+      "imageHint": "glowing mushroom"
+    },
+    {
+      "id": "story1_panel3",
+      "description": "Inside the cave, a majestic dragon slumbered peacefully on a pile of ancient books.",
+      "imageUrl": "https://picsum.photos/seed/sleepingdragon/600/400",
+      "imageHint": "sleeping dragon"
+    },
+    {
+      "id": "story1_panel4",
+      "description": "The knight chose not to wake the beast, but instead picked up a book and began to read.",
+      "imageUrl": "https://picsum.photos/seed/readingknight/600/400",
+      "imageHint": "reading knight"
+    }
+  ]
+}
