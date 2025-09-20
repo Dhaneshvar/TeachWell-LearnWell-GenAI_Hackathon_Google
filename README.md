@@ -1,5 +1,7 @@
 # TeachWell-LearnWell
 
+<img src='./docs/Logo.png'>
+
 Unlock the power of storytelling with Gen AI. Create engaging, visually rich narratives for your students or embark on a magical learning journey.
 
 ## About The Project
